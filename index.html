@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso al Video</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Contenedor de preguntas -->
+  <div class="preguntas" id="preguntas">
+    <div class="pregunta-box">
+      <div class="pregunta" id="pregunta1">
+        <p>¿Quién es mi MJ japonesa?</p>
+        <input type="text" id="respuesta1" placeholder="Escribe tu respuesta">
+        <button onclick="verificarRespuesta1()">Enviar</button>
+      </div>
+      <div class="pregunta" id="pregunta2" style="display:none">
+        <p>Escribe su nombre:</p>
+        <input type="text" id="respuesta2" placeholder="Nombre">
+        <button onclick="verificarRespuesta2()">Enviar</button>
+      </div>
+      <p id="mensajeError" style="color:red; display:none; margin-top:10px;"></p>
+    </div>
+  </div>
+
+  <!-- Video de fondo -->
+  <video autoplay muted loop playsinline class="video-fondo" id="video" style="display:none">
+    <source src="floresamarrillas.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+  </video>
+
+  <!-- Contenedor de corazones -->
+  <div class="corazones" id="corazones" style="display:none"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

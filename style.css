@@ -1,0 +1,93 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #87CEEB; /* Fondo celeste */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preguntas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+/* Caja de preguntas llamativa */
+.pregunta-box {
+  width: 380px;
+  padding: 40px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #FF4D6D, #FF9ABF, #FF1E56);
+  box-shadow: 0 0 50px rgba(255,0,100,0.7), 0 0 100px rgba(255,0,150,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: pulse 1.5s infinite;
+}
+
+/* Animación de pulso para la caja */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.pregunta {
+  width: 100%;
+  text-align: center;
+}
+
+.pregunta p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  margin-bottom: 15px;
+}
+
+.pregunta input {
+  width: 80%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  margin-bottom: 12px;
+}
+
+.pregunta input:focus {
+  border-color: #FF1E56;
+  outline: none;
+  box-shadow: 0 0 10px #FF1E56;
+}
+
+.pregunta button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  background-color: #fff;
+  color: #FF4D6D;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.pregunta button:hover {
+  background-color: #ffe0eb;
+  transform: scale(1.05);
+}
+
+#mensajeError {
+  color: yellow;
+  font-weight: bold;
+  margin-top: 10px;
+  text-shadow: 1px 1px 2px black;
+}
